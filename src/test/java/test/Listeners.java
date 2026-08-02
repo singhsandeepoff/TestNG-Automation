@@ -17,7 +17,7 @@ public class Listeners implements ITestListener {
     public void onTestFailure(ITestResult result) {
         //screenshot code
         //response if API is failed
-        System.out.println("I failed executed Listeners Pass code" + result.getName());
+        System.out.println("I failed executing Listeners Pass code" + result.getName());
     }
     @Override
     public void onTestSkipped(ITestResult result) {
